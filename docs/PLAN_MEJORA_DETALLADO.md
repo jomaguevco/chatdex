@@ -1,4 +1,4 @@
-# 🎯 PLAN DE MEJORA DETALLADO - CHATDEX
+# PLAN DE MEJORA DETALLADO - CHATDEX
 
 **Fecha de inicio:** ${new Date().toLocaleDateString('es-PE')}  
 **Versión objetivo:** 2.0.0  
@@ -6,20 +6,20 @@
 
 ---
 
-## 📋 RESUMEN EJECUTIVO
+## RESUMEN EJECUTIVO
 
 Este plan detalla las mejoras necesarias para transformar ChatDex de un chatbot funcional a uno de **clase empresarial** con:
-- ✅ Interactividad completa (botones, respuestas rápidas)
-- ✅ Validación automática de pagos
-- ✅ Experiencia de usuario mejorada
-- ✅ Sistema robusto de manejo de errores
-- ✅ Analytics y reportes en tiempo real
+- Sí Interactividad completa (botones, respuestas rápidas)
+- Sí Validación automática de pagos
+- Sí Experiencia de usuario mejorada
+- Sí Sistema robusto de manejo de errores
+- Sí Analytics y reportes en tiempo real
 
 ---
 
-## 🔴 FASE 1: MEJORAS CRÍTICAS (Semanas 1-3)
+## FASE 1: MEJORAS CRÍTICAS (Semanas 1-3)
 
-### 📅 SEMANA 1: Validaciones y Flujos Mejorados
+### SEMANA 1: Validaciones y Flujos Mejorados
 
 #### Día 1-2: Refactorizar Flujo Inicial
 
@@ -89,12 +89,12 @@ async confirmOrder(phoneNumber, whatsappHandler, sessionState) {
   
   if (!stockCheck.allAvailable) {
     await whatsappHandler.sendMessage(phoneNumber,
-      `⚠️ *Alerta de Stock*\n\n` +
+      `*Alerta de Stock*\n\n` +
       `Algunos productos ya no tienen stock suficiente:\n\n` +
       stockCheck.unavailable.map(p => 
         `• ${p.nombre}: Solicitado ${p.cantidad}, Disponible ${p.stock}`
       ).join('\n') +
-      `\n\n💡 ¿Deseas continuar con los productos disponibles o modificar tu pedido?`
+      `\n\n¿Deseas continuar con los productos disponibles o modificar tu pedido?`
     );
     
     // Mostrar botones: "Continuar" | "Modificar"
@@ -158,7 +158,7 @@ function validateDNI(dni) {
 
 ---
 
-### 📅 SEMANA 2: Interactividad con Botones
+### SEMANA 2: Interactividad con Botones
 
 #### Día 1-2: Implementar Botones Interactivos de WhatsApp
 
@@ -196,16 +196,16 @@ class WhatsAppButtons {
   
   static createConfirmationButtons() {
     return [
-      { title: '✅ Confirmar', id: 'confirm_yes' },
-      { title: '❌ Cancelar', id: 'confirm_no' }
+      { title: 'Sí Confirmar', id: 'confirm_yes' },
+      { title: 'No Cancelar', id: 'confirm_no' }
     ];
   }
   
   static createPaymentButtons() {
     return [
-      { title: '💳 Yape', id: 'payment_yape' },
-      { title: '💳 Plin', id: 'payment_plin' },
-      { title: '❌ Cancelar', id: 'payment_cancel' }
+      { title: 'Yape', id: 'payment_yape' },
+      { title: 'Plin', id: 'payment_plin' },
+      { title: 'No Cancelar', id: 'payment_cancel' }
     ];
   }
 }
@@ -273,7 +273,7 @@ static createQuickReply(text, quickReplies) {
 
 ---
 
-### 📅 SEMANA 3: Sistema de Pagos Mejorado
+### SEMANA 3: Sistema de Pagos Mejorado
 
 #### Día 1-2: Códigos de Pago Únicos
 
@@ -358,9 +358,9 @@ class PaymentCodeService {
 
 ---
 
-## 🟡 FASE 2: MEJORAS IMPORTANTES (Semanas 4-6)
+## FASE 2: MEJORAS IMPORTANTES (Semanas 4-6)
 
-### 📅 SEMANA 4: Experiencia de Usuario
+### SEMANA 4: Experiencia de Usuario
 
 #### Día 1-2: Carrito Persistente
 
@@ -388,7 +388,7 @@ class PaymentCodeService {
 
 ---
 
-### 📅 SEMANA 5: Seguimiento de Pedidos
+### SEMANA 5: Seguimiento de Pedidos
 
 #### Día 1-3: Sistema de Estados de Pedido
 
@@ -409,7 +409,7 @@ class PaymentCodeService {
 
 ---
 
-### 📅 SEMANA 6: Multimodalidad
+### SEMANA 6: Multimodalidad
 
 #### Día 1-2: Procesamiento de Imágenes
 
@@ -429,9 +429,9 @@ class PaymentCodeService {
 
 ---
 
-## 🟢 FASE 3: MEJORAS AVANZADAS (Semanas 7-9)
+## FASE 3: MEJORAS AVANZADAS (Semanas 7-9)
 
-### 📅 SEMANA 7: Analytics y Reportes
+### SEMANA 7: Analytics y Reportes
 
 #### Día 1-3: Sistema de Métricas
 
@@ -451,7 +451,7 @@ class PaymentCodeService {
 
 ---
 
-### 📅 SEMANA 8: IA Avanzada
+### SEMANA 8: IA Avanzada
 
 #### Día 1-3: Fine-tuning de Modelos
 
@@ -471,7 +471,7 @@ class PaymentCodeService {
 
 ---
 
-### 📅 SEMANA 9: Seguridad y Optimización
+### SEMANA 9: Seguridad y Optimización
 
 #### Día 1-2: Rate Limiting
 
@@ -491,14 +491,14 @@ class PaymentCodeService {
 
 ---
 
-## 📊 SEGUIMIENTO Y MÉTRICAS
+## SEGUIMIENTO Y MÉTRICAS
 
 ### Dashboard de Progreso
 
 Crear archivo `PROGRESO.md` para trackear:
 
 ```markdown
-# 📊 Progreso de Mejoras
+# Progreso de Mejoras
 
 ## Fase 1: Mejoras Críticas (Semanas 1-3)
 - [ ] Semana 1: Validaciones (0%)
@@ -518,22 +518,22 @@ Crear archivo `PROGRESO.md` para trackear:
 
 ---
 
-## 🎯 OBJETIVOS FINALES
+## OBJETIVOS FINALES
 
 Al finalizar este plan, el chatbot debería:
 
-✅ Tener interactividad completa con botones  
-✅ Validar pagos automáticamente (cuando sea posible)  
-✅ Ofrecer experiencia de usuario mejorada  
-✅ Tener sistema robusto de seguimiento de pedidos  
-✅ Procesar múltiples tipos de contenido  
-✅ Tener analytics y reportes en tiempo real  
-✅ Ser más inteligente con IA mejorada  
-✅ Estar protegido contra abusos  
+Sí Tener interactividad completa con botones  
+Sí Validar pagos automáticamente (cuando sea posible)  
+Sí Ofrecer experiencia de usuario mejorada  
+Sí Tener sistema robusto de seguimiento de pedidos  
+Sí Procesar múltiples tipos de contenido  
+Sí Tener analytics y reportes en tiempo real  
+Sí Ser más inteligente con IA mejorada  
+Sí Estar protegido contra abusos  
 
 ---
 
-## 📝 NOTAS DE IMPLEMENTACIÓN
+## NOTAS DE IMPLEMENTACIÓN
 
 ### Prioridades
 1. **CRÍTICO:** Fase 1 completa antes de pasar a Fase 2
@@ -541,15 +541,15 @@ Al finalizar este plan, el chatbot debería:
 3. **NICE TO HAVE:** Fase 3 puede posponerse si hay problemas en Fases anteriores
 
 ### Recursos Necesarios
-- ✅ Desarrollador full-time (9 semanas)
-- ✅ Acceso a APIs de pago (investigar disponibilidad)
-- ✅ Base de datos mejorada (PostgreSQL recomendado para analytics)
-- ✅ Servidor de desarrollo y testing
+- Sí Desarrollador full-time (9 semanas)
+- Sí Acceso a APIs de pago (investigar disponibilidad)
+- Sí Base de datos mejorada (PostgreSQL recomendado para analytics)
+- Sí Servidor de desarrollo y testing
 
 ### Riesgos
-- ⚠️ APIs de Yape/Plin pueden no estar disponibles públicamente
-- ⚠️ Fine-tuning de modelos requiere datos y recursos
-- ⚠️ WhatsApp puede cambiar APIs (mantener actualizado)
+- APIs de Yape/Plin pueden no estar disponibles públicamente
+- Fine-tuning de modelos requiere datos y recursos
+- WhatsApp puede cambiar APIs (mantener actualizado)
 
 ---
 

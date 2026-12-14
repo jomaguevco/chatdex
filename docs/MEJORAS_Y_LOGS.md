@@ -1,10 +1,10 @@
-# 📋 Documentación de Logs y Mejoras - Chatbot WhatsApp
+# Documentación de Logs y Mejoras - Chatbot WhatsApp
 
-## 📅 Fecha de creación: 27 de Noviembre, 2025
+## Fecha de creación: 27 de Noviembre, 2025
 
 ---
 
-## 🔴 PROBLEMA CRÍTICO #1: Transcripción de "confirmo" como "firumon"
+## PROBLEMA CRÍTICO #1: Transcripción de "confirmo" como "firumon"
 
 ### Descripción del problema:
 Cuando el usuario dice **"confirmo"** por voz, Whisper lo transcribe incorrectamente como **"firumon"**, lo que causa que:
@@ -33,7 +33,7 @@ Cuando el usuario dice **"confirmo"** por voz, Whisper lo transcribe incorrectam
 
 ---
 
-## 🔴 PROBLEMA CRÍTICO #2: Pérdida de contexto del pedido
+## PROBLEMA CRÍTICO #2: Pérdida de contexto del pedido
 
 ### Descripción del problema:
 Después de que el usuario dice "confirmo" (o cualquier variante), el bot:
@@ -61,7 +61,7 @@ Después de que el usuario dice "confirmo" (o cualquier variante), el bot:
 
 ---
 
-## 🟡 PROBLEMA MEDIO #3: Errores de transcripción comunes
+## PROBLEMA MEDIO #3: Errores de transcripción comunes
 
 ### Descripción del problema:
 Whisper transcribe incorrectamente varias palabras comunes:
@@ -87,11 +87,11 @@ Whisper transcribe incorrectamente varias palabras comunes:
 
 ---
 
-## 🟡 PROBLEMA MEDIO #4: Errores de API (Token inválido)
+## PROBLEMA MEDIO #4: Errores de API (Token inválido)
 
 ### Descripción del problema:
 ```
-[ERROR] ❌ Error al buscar productos
+[ERROR] No Error al buscar productos
 {
   "query": "hacer un pedido",
   "error": "Request failed with status code 403",
@@ -107,7 +107,7 @@ Whisper transcribe incorrectamente varias palabras comunes:
 
 ---
 
-## 🟢 MEJORAS SUGERIDAS
+## MEJORAS SUGERIDAS
 
 ### 1. Mejorar detección de confirmación
 - Agregar más variantes de transcripción al patrón de confirmación
@@ -131,7 +131,7 @@ Whisper transcribe incorrectamente varias palabras comunes:
 
 ---
 
-## 📊 ESTADÍSTICAS DE ERRORES
+## ESTADÍSTICAS DE ERRORES
 
 ### Errores más comunes (últimos logs):
 1. **Transcripción incorrecta**: "firumon" en lugar de "confirmo"
@@ -141,17 +141,17 @@ Whisper transcribe incorrectamente varias palabras comunes:
 
 ---
 
-## 🔧 PRÓXIMOS PASOS
+## PRÓXIMOS PASOS
 
-1. ✅ **URGENTE**: Corregir detección de "confirmo" para incluir "firumon"
-2. ✅ **URGENTE**: Mejorar preservación del contexto del pedido
-3. ⏳ **IMPORTANTE**: Crear diccionario de correcciones de transcripción
-4. ⏳ **IMPORTANTE**: Mejorar búsqueda de pedidos activos
-5. ⏳ **MEJORA**: Agregar más logs para debugging
+1. Sí **URGENTE**: Corregir detección de "confirmo" para incluir "firumon"
+2. Sí **URGENTE**: Mejorar preservación del contexto del pedido
+3. **IMPORTANTE**: Crear diccionario de correcciones de transcripción
+4. **IMPORTANTE**: Mejorar búsqueda de pedidos activos
+5. **MEJORA**: Agregar más logs para debugging
 
 ---
 
-## 📝 NOTAS ADICIONALES
+## NOTAS ADICIONALES
 
 - El bot está funcionando correctamente para crear pedidos
 - El problema principal es la pérdida de contexto después de "confirmo"
@@ -160,7 +160,7 @@ Whisper transcribe incorrectamente varias palabras comunes:
 
 ---
 
-## 🔄 HISTORIAL DE CAMBIOS
+## HISTORIAL DE CAMBIOS
 
 ### 27/11/2025 - Creación del documento
 - Documentado problema de transcripción "confirmo" → "firumon"
@@ -168,7 +168,7 @@ Whisper transcribe incorrectamente varias palabras comunes:
 - Identificados errores comunes en logs
 
 ### 27/11/2025 - Sistema de corrección ULTRA ROBUSTO implementado
-- ✅ **NUEVO**: Creado módulo `transcriptionCorrector.js` con diccionario MÁS EXHAUSTIVO
+- Sí **NUEVO**: Creado módulo `transcriptionCorrector.js` con diccionario MÁS EXHAUSTIVO
   - **MÁS DE 500+ variantes de transcripción cubiertas**
   - Cubre TODO el flujo: pedido → confirmación → autenticación → pago → finalización
   - **Fuzzy matching** con algoritmo de Levenshtein para detectar variantes similares
@@ -178,18 +178,18 @@ Whisper transcribe incorrectamente varias palabras comunes:
   - **Coincidencia exacta, parcial y fuzzy** para cubrir todos los casos
   - **Normalización avanzada** de espacios, puntuación y duplicaciones
 
-- ✅ **MEJORADO**: Detección de confirmación
+- Sí **MEJORADO**: Detección de confirmación
   - Usa el nuevo corrector para detectar todas las variantes
   - Detecta intención "confirmar_pedido" automáticamente
   - Más robusto y preciso
 
-- ✅ **MEJORADO**: Detección de métodos de pago
+- Sí **MEJORADO**: Detección de métodos de pago
   - Usa el nuevo corrector para detectar transferencia, efectivo, yape, plin
   - Detecta intenciones específicas de pago
   - Maneja todas las variantes de transcripción
 
 ### 27/11/2025 - Correcciones implementadas
-- ✅ **CORREGIDO**: Agregado diccionario de correcciones de transcripción
+- Sí **CORREGIDO**: Agregado diccionario de correcciones de transcripción
   - "firumon" → "confirmo"
   - "firmon" → "confirmo"
   - "confirno" → "confirmo"
@@ -199,24 +199,24 @@ Whisper transcribe incorrectamente varias palabras comunes:
   - "gonzilar" → "cancelar"
   - Y más variantes comunes
 
-- ✅ **CORREGIDO**: Corrección de duplicaciones al inicio
+- Sí **CORREGIDO**: Corrección de duplicaciones al inicio
   - "Conconfirmo" → "confirmo" (elimina "Con" duplicado)
   - "Conconfirmar" → "confirmar"
   - Maneja mayúsculas y minúsculas
 
-- ✅ **CORREGIDO**: Mejorada detección de confirmación
+- Sí **CORREGIDO**: Mejorada detección de confirmación
   - Ahora acepta "confirmo" solo si hay un pedido activo
   - No requiere mencionar "pedido" explícitamente
   - Más flexible para manejar transcripciones erróneas
   - Busca pedido activo en BD si no se encuentra en sesión
   - Incluye estado "awaiting_client_confirmation" como válido
 
-- ✅ **CORREGIDO**: Aplicación de correcciones antes de mostrar "Entendí:"
+- Sí **CORREGIDO**: Aplicación de correcciones antes de mostrar "Entendí:"
   - Las correcciones se aplican inmediatamente después de la transcripción
   - El usuario ve la transcripción corregida
   - El procesamiento usa la transcripción corregida
 
-- ✅ **MEJORADO**: Preservación del contexto del pedido
+- Sí **MEJORADO**: Preservación del contexto del pedido
   - Búsqueda mejorada de pedidos activos (sesión, stateObj, BD)
   - Verificación de estado antes de procesar confirmación
   - Busca pedido en BD directamente si no se encuentra en sesión

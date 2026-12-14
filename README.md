@@ -2,24 +2,24 @@
   <img src=".github/banner.svg" alt="Chatdex: Chatbot de WhatsApp con voz que toma pedidos para el sistema Kardex" width="100%">
 </p>
 
-# 🤖 ChatDex - Chatbot WhatsApp con Voz para Sistema KARDEX
+# ChatDex - Chatbot WhatsApp con Voz para Sistema KARDEX
 
 Bot de WhatsApp completamente **gratuito** con reconocimiento de voz que se integra con el sistema de ventas KARDEX. Los clientes pueden enviar mensajes de texto o notas de voz para hacer pedidos automáticamente.
 
-## ✨ Características
+## Características
 
-- 📱 **WhatsApp nativo** - Conexión directa sin APIs de pago (Venom-Bot)
-- 🎤 **Reconocimiento de voz** - Transcripción local con Whisper (español peruano)
-- 🤖 **IA integrada** - Búsqueda semántica y fuzzy matching de productos
-- 💡 **Sugerencias inteligentes** - Propone productos similares si no encuentra exacto
-- 🛒 **Integración completa** con sistema KARDEX existente
-- 💰 **Notificaciones automáticas** - Notifica a vendedores/administradores
-- 🔄 **Gestión de pedidos** en tiempo real con confirmación
-- 💾 **Base de datos local** (SQLite) para sesiones
-- 📊 **Manejo inteligente** de cantidades, unidades y direcciones peruanas
-- 🆓 **100% gratuito** - Sin costos de APIs externas
+- **WhatsApp nativo** - Conexión directa sin APIs de pago (Venom-Bot)
+- **Reconocimiento de voz** - Transcripción local con Whisper (español peruano)
+- **IA integrada** - Búsqueda semántica y fuzzy matching de productos
+- **Sugerencias inteligentes** - Propone productos similares si no encuentra exacto
+- **Integración completa** con sistema KARDEX existente
+- **Notificaciones automáticas** - Notifica a vendedores/administradores
+- **Gestión de pedidos** en tiempo real con confirmación
+- **Base de datos local** (SQLite) para sesiones
+- **Manejo inteligente** de cantidades, unidades y direcciones peruanas
+- **100% gratuito** - Sin costos de APIs externas
 
-## 📋 Requisitos previos
+## Requisitos previos
 
 ### 1. Node.js
 ```bash
@@ -51,7 +51,7 @@ sudo apt update && sudo apt install ffmpeg
 # Descargar desde: https://ffmpeg.org/download.html
 ```
 
-## 🚀 Instalación
+## Instalación
 
 ### 1. Clonar o descargar el proyecto
 ```bash
@@ -94,7 +94,7 @@ YAPE_NAME=Tu Negocio
 PLIN_NUMBER=987654321
 
 # Configuración del bot
-WELCOME_MESSAGE=¡Hola! 👋 Soy el asistente virtual. ¿En qué puedo ayudarte?
+WELCOME_MESSAGE=¡Hola! Soy el asistente virtual. ¿En qué puedo ayudarte?
 CONFIRMATION_TIMEOUT=10
 TIMEZONE=America/Lima
 ```
@@ -110,7 +110,7 @@ En el primer inicio:
 3. El bot se conectará automáticamente
 4. ¡Listo! Ya puedes recibir pedidos por WhatsApp
 
-## 🔧 Integración con KARDEX
+## Integración con KARDEX
 
 El bot se conecta automáticamente a estos endpoints de tu sistema:
 
@@ -122,18 +122,18 @@ El bot se conecta automáticamente a estos endpoints de tu sistema:
 
 **Nota:** El chatbot no crea pedidos directamente, solo notifica a vendedores/administradores para que procesen el pedido manualmente desde el sistema KARDEX.
 
-## 💬 Ejemplos de uso
+## Ejemplos de uso
 
 ### Pedido por texto
 ```
 Cliente: Hola, quiero 2 panes integrales y 1 yogurt de litro
 
 Bot:
-📦 Resumen de tu pedido:
+Resumen de tu pedido:
 • 2× Pan Integral - S/ 7.50 c/u
 • 1× Yogurt Natural 1L - S/ 9.50
 
-💵 Total: S/ 24.50
+Total: S/ 24.50
 
 ¿Confirmas el pedido? Responde "CONFIRMO" para continuar.
 ```
@@ -143,13 +143,13 @@ Bot:
 Cliente: (nota de voz) "Necesito tres pollos a la brasa para el sábado"
 
 Bot:
-🎤 Escuché: "necesito tres pollos a la brasa para el sabado"
+Escuché: "necesito tres pollos a la brasa para el sabado"
 
-📦 Resumen de tu pedido:
+Resumen de tu pedido:
 • 3× Pollo a la Brasa - S/ 45.00 c/u
 
-💵 Total: S/ 135.00
-📅 Entrega: Sábado
+Total: S/ 135.00
+Entrega: Sábado
 
 ¿Confirmas? Responde "CONFIRMO"
 ```
@@ -159,18 +159,18 @@ Bot:
 Cliente: CONFIRMO
 
 Bot:
-✅ Pedido confirmado! 🎉
+Sí Pedido confirmado! 
 
 Para completar tu pedido, realiza el pago:
-💳 Yape/Plin: 987654321
-👤 A nombre de: Mi Negocio
+Yape/Plin: 987654321
+A nombre de: Mi Negocio
 
 [Envía QR de pago]
 
 Cuando hagas el pago, envía una captura o escribe "PAGADO"
 ```
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 /chatdex.com/
@@ -200,7 +200,7 @@ Cuando hagas el pago, envía una captura o escribe "PAGADO"
 └── README.md
 ```
 
-## 🔄 Flujo completo del bot
+## Flujo completo del bot
 
 1. **Recepción** - Usuario envía mensaje/voz por WhatsApp
 2. **Transcripción** - Si es voz, Whisper convierte a texto
@@ -213,7 +213,7 @@ Cuando hagas el pago, envía una captura o escribe "PAGADO"
 9. **Pago** - Muestra información de pago y espera confirmación
 10. **Seguimiento** - Permite consultar estado del pedido
 
-## 🛠️ Comandos del bot
+## Comandos del bot
 
 Los usuarios pueden usar estos comandos:
 
@@ -225,15 +225,15 @@ Los usuarios pueden usar estos comandos:
 - `AYUDA` - Mostrar ayuda
 - `ESTADO` - Ver estado del último pedido
 
-## 🔐 Seguridad
+## Seguridad
 
-- ✅ Token de autenticación para llamadas a KARDEX
-- ✅ Validación de números de WhatsApp permitidos (opcional)
-- ✅ Timeout de sesiones (10 minutos por defecto)
-- ✅ Logs de todas las transacciones
-- ✅ No se almacenan datos sensibles de pago
+- Sí Token de autenticación para llamadas a KARDEX
+- Sí Validación de números de WhatsApp permitidos (opcional)
+- Sí Timeout de sesiones (10 minutos por defecto)
+- Sí Logs de todas las transacciones
+- Sí No se almacenan datos sensibles de pago
 
-## 📊 Base de datos local
+## Base de datos local
 
 El bot usa SQLite para almacenar:
 
@@ -242,7 +242,7 @@ El bot usa SQLite para almacenar:
 - **Historial** - Registro de interacciones
 - **Métricas** - Estadísticas de uso
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### El QR no aparece
 ```bash
@@ -280,7 +280,7 @@ ffmpeg -version
 chmod 755 temp/
 ```
 
-## 🚀 Despliegue en producción
+## Despliegue en producción
 
 ### Opción 1: Servidor local (24/7)
 ```bash
@@ -305,7 +305,7 @@ pm2 restart chatdex
 
 **Nota:** Venom-Bot requiere mantener la sesión de WhatsApp activa, funciona mejor en servidor dedicado.
 
-## 📝 Próximas mejoras
+## Próximas mejoras
 
 - [ ] Panel web de administración
 - [ ] Múltiples métodos de pago
@@ -315,7 +315,7 @@ pm2 restart chatdex
 - [ ] Webhooks para notificaciones
 - [ ] Chatbot con IA (GPT) para respuestas más naturales
 
-## 🤝 Contribuir
+## Contribuir
 
 Las contribuciones son bienvenidas. Por favor:
 
@@ -325,11 +325,11 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
 5. Abre un Pull Request
 
-## 📄 Licencia
+## Licencia
 
 MIT License - Úsalo libremente en tus proyectos.
 
-## 📧 Soporte
+## Soporte
 
 Si tienes problemas o preguntas:
 - Revisa la sección de Troubleshooting
@@ -338,7 +338,7 @@ Si tienes problemas o preguntas:
 
 ---
 
-**Desarrollado con ❤️ para integración con Sistema KARDEX**
+**Desarrollado con para integración con Sistema KARDEX**
 
 ---
 

@@ -1,4 +1,4 @@
-# 🎤 Mejorar Transcripción de Audio
+# Mejorar Transcripción de Audio
 
 ## Opciones Disponibles
 
@@ -13,17 +13,17 @@
 
 ### 2. **OpenAI Whisper API (Recomendado - Máxima Precisión)**
 - **Ventajas:**
-  - ✅ Mayor precisión que Whisper local
-  - ✅ Mejor reconocimiento de acentos y dialectos
-  - ✅ Manejo superior de ruido de fondo
-  - ✅ Respuesta más rápida
-  - ✅ Fallback automático a Whisper local si falla
+  - Sí Mayor precisión que Whisper local
+  - Sí Mejor reconocimiento de acentos y dialectos
+  - Sí Manejo superior de ruido de fondo
+  - Sí Respuesta más rápida
+  - Sí Fallback automático a Whisper local si falla
 
 - **Desventajas:**
-  - ⚠️ Requiere API key de OpenAI (tiene costo)
-  - ⚠️ Costo aproximado: $0.006 por minuto de audio
+  - Requiere API key de OpenAI (tiene costo)
+  - Costo aproximado: $0.006 por minuto de audio
 
-## 🚀 Configuración Rápida
+## Configuración Rápida
 
 ### Opción A: Usar Whisper Local Mejorado (Gratis)
 
@@ -55,41 +55,41 @@ pip3 install openai-whisper
    npm start
    ```
 
-## 📊 Comparación de Precisión
+## Comparación de Precisión
 
 | Método | Precisión | Velocidad | Costo |
 |--------|-----------|-----------|-------|
 | Whisper Local (large-v3) | ~85-90% | Lenta (30-60s) | Gratis |
 | OpenAI Whisper API | ~95-98% | Rápida (5-15s) | $0.006/min |
 
-## 🔧 Mejoras Implementadas
+## Mejoras Implementadas
 
 ### Preprocesamiento de Audio
-- ✅ Normalización de volumen
-- ✅ Filtrado de ruido (highpass/lowpass)
-- ✅ Normalización dinámica de audio
-- ✅ Conversión optimizada a WAV/MP3
+- Sí Normalización de volumen
+- Sí Filtrado de ruido (highpass/lowpass)
+- Sí Normalización dinámica de audio
+- Sí Conversión optimizada a WAV/MP3
 
 ### Configuración de Whisper Local
-- ✅ `beam_size` aumentado a 10 (mejor búsqueda)
-- ✅ `best_of` configurado a 5 (múltiples candidatos)
-- ✅ `condition_on_previous_text` activado (mejor contexto)
-- ✅ Filtros de calidad (compression_ratio_threshold, logprob_threshold)
-- ✅ Prompt inicial para mejor reconocimiento de español peruano
+- Sí `beam_size` aumentado a 10 (mejor búsqueda)
+- Sí `best_of` configurado a 5 (múltiples candidatos)
+- Sí `condition_on_previous_text` activado (mejor contexto)
+- Sí Filtros de calidad (compression_ratio_threshold, logprob_threshold)
+- Sí Prompt inicial para mejor reconocimiento de español peruano
 
 ### OpenAI Whisper API
-- ✅ Prompt personalizado para español peruano
-- ✅ Fallback automático a Whisper local
-- ✅ Conversión automática a formato óptimo (MP3)
-- ✅ Manejo robusto de errores
+- Sí Prompt personalizado para español peruano
+- Sí Fallback automático a Whisper local
+- Sí Conversión automática a formato óptimo (MP3)
+- Sí Manejo robusto de errores
 
-## 💡 Recomendaciones
+## Recomendaciones
 
 1. **Para desarrollo/pruebas:** Usa Whisper Local (gratis)
 2. **Para producción:** Usa OpenAI Whisper API (máxima precisión)
 3. **Para ahorrar costos:** Usa Whisper Local con las mejoras implementadas
 
-## 🐛 Solución de Problemas
+## Solución de Problemas
 
 ### La transcripción sigue siendo imprecisa
 
@@ -114,7 +114,7 @@ pip3 install openai-whisper
 - Revisa los logs para ver el error específico
 - El bot automáticamente usará Whisper local como fallback
 
-## 📝 Notas
+## Notas
 
 - El bot automáticamente detecta si debe usar API o local según la configuración
 - Si la API falla, automáticamente intenta con Whisper local

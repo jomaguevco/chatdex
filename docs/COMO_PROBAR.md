@@ -1,4 +1,4 @@
-# 🧪 Cómo Probar Chatdex
+# Cómo Probar Chatdex
 
 ## Pruebas Rápidas (Sin WhatsApp)
 
@@ -32,13 +32,13 @@ npm start
 
 Desde **OTRO teléfono** (no el que escaneó el QR), envía estos mensajes:
 
-#### 📝 Saludo
+#### Saludo
 ```
 Hola
 ```
 **Respuesta esperada:** Mensaje de bienvenida con opciones
 
-#### 📦 Solicitar Catálogo
+#### Solicitar Catálogo
 ```
 CATALOGO
 ```
@@ -52,7 +52,7 @@ Qué productos tienen?
 ```
 **Respuesta esperada:** Lista de productos con precios y stock
 
-#### 🛒 Hacer un Pedido
+#### Hacer un Pedido
 ```
 Quiero comprar 2 laptops
 ```
@@ -64,7 +64,7 @@ Necesito 3 audífonos
 
 ### Paso 4: Probar Mensajes de Voz
 
-#### 🎤 Solicitar Catálogo por Voz
+#### Solicitar Catálogo por Voz
 1. Envía un mensaje de voz diciendo:
    - "Muéstrame el catálogo"
    - "Quiero ver los productos"
@@ -75,7 +75,7 @@ Necesito 3 audífonos
    - Procesará el texto
    - Responderá con el catálogo
 
-#### ⚠️ Nota sobre Audio
+#### Nota sobre Audio
 - **Con OpenAI Whisper API:** Transcribe automáticamente y funciona perfecto
 - **Sin OpenAI Whisper API:** Necesitas instalar Whisper local:
   ```bash
