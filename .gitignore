@@ -40,3 +40,4 @@ Thumbs.db
 # QR codes generated
 qr/generated/
 
+.env.bak

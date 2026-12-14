@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="Chatdex: Chatbot de WhatsApp con voz que toma pedidos para el sistema Kardex" width="100%">
+</p>
+
 # 🤖 ChatDex - Chatbot WhatsApp con Voz para Sistema KARDEX
 
 Bot de WhatsApp completamente **gratuito** con reconocimiento de voz que se integra con el sistema de ventas KARDEX. Los clientes pueden enviar mensajes de texto o notas de voz para hacer pedidos automáticamente.
@@ -336,3 +340,8 @@ Si tienes problemas o preguntas:
 
 **Desarrollado con ❤️ para integración con Sistema KARDEX**
 
+---
+
+<p align="center">
+  <sub>Hecho por <a href="https://github.com/jomaguevco">José Mariano Guevara</a> · Chiclayo, Perú</sub>
+</p>
